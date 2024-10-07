@@ -1,12 +1,12 @@
 # Integrantes
 
-- Juan Sebastian Viracacha Suarez 
+- Juan Sebastián Viracacha Suarez 
   - Código: 0000247432
-- Juan Carlos Hernandez Marino
+- Juan Carlos Hernández Marino
   - Código: 0000219630
 - Juan Esteban Villalobos Clavijo
   - Código: 0000247532
-- Julian Francisco Martinez Carillo
+- Julián Francisco Martínez Carillo
   - Código: 0000220017
 
 # Índice
