@@ -27,7 +27,7 @@
         - [Variables y Ubicación de Memoria del Arduino](#variables-y-ubicación-de-memoria-del-arduino)
         - [Diagrama de Lader](#diagrama-de-lader-openplc)
     - [Circuito Funcional](#circuito-funcional)
-        - [Prototipado]
+        - [Prototipado](#Prototipado)
        
 
 3. [Análisis](#análisis)
