@@ -20,7 +20,7 @@
         - [Diagrama de Lader](#diagrama-de-lader)
         - [Variables](#variables)
         - [HMI](#hmi)
-            - [Explicación](#explicación)
+            - [Explicación](https://github.com/julian56901/Parcial-2-Auto/wiki/2.-Procedimiento#explicaci%C3%B3n)
             - [Componentes del Sistema](https://github.com/julian56901/Parcial-2-Auto/wiki/2.-Procedimiento#componentes-del-sistema)
             - [Funcionamiento del Sistema](https://github.com/julian56901/Parcial-2-Auto/wiki/2.-Procedimiento#funcionamiento-del-sistema)
             - [Simulación Exclusiva](https://github.com/julian56901/Parcial-2-Auto/wiki/2.-Procedimiento#simulaci%C3%B3n-exclusiva)
