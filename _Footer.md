@@ -24,7 +24,7 @@
             - [Componentes del Sistema](https://github.com/julian56901/Parcial-2-Auto/wiki/2.-Procedimiento#componentes-del-sistema)
             - [Funcionamiento del Sistema](https://github.com/julian56901/Parcial-2-Auto/wiki/2.-Procedimiento#funcionamiento-del-sistema)
             - [Simulación Exclusiva](https://github.com/julian56901/Parcial-2-Auto/wiki/2.-Procedimiento#simulaci%C3%B3n-exclusiva)
-            - [Estados del Sistema](#estados-del-sistema)
+            - [Estados del Sistema:](https://github.com/julian56901/Parcial-2-Auto/wiki/2.-Procedimiento#estados-del-sistema)
     - [OPENPLC](#openplc)
         - [Variables y Ubicación de Memoria del Arduino](#variables-y-ubicación-de-memoria-del-arduino)
         - [Diagrama de Lader](#diagrama-de-lader-openplc)
