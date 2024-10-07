@@ -1,7 +1,11 @@
 # Integrantes
 
-- Miguel Angel Chachati Ramirez 
-  - Código: 0000232998
+- Juan Sebastian Viracacha Suarez 
+  - Código: 0000247432
+- Juan Carlos Hernandez Marino
+  - Código: 0000219630
+- Juan Esteban Villalobos Clavijo
+  - Código: 0000247532
 - Julian Francisco Martinez Carillo
   - Código: 0000220017
 
