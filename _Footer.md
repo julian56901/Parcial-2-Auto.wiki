@@ -22,7 +22,6 @@
         - [HMI](#hmi)
             - [Explicación](#explicación)
             - [Estados del Sistema](#estados-del-sistema)
-            - [Cómo Funciona](#cómo-funciona)
     - [OPENPLC](#openplc)
         - [Variables y Ubicación de Memoria del Arduino](#variables-y-ubicación-de-memoria-del-arduino)
         - [Diagrama de Lader](#diagrama-de-lader-openplc)
