@@ -38,4 +38,4 @@
 4. [Conclusiones](#conclusiones)
     - [Generales](#generales)
     - [Específicas](#específicas)
-5. [Aportes](https://github.com/julian56901/Parcial-2-Auto/wiki/5.Aportes)
+5. [5. Aportes](https://github.com/julian56901/Parcial-2-Auto/wiki/5.-Aportes)
